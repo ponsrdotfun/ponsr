@@ -8,9 +8,9 @@
   "startBlock": 26841846,
   "mechanism": "current-v2-bonding-curve"
  },
- "generatedAt": "2026-12-20T23:59:12.902Z",
- "observedAt": "2026-12-20T23:59:12.902Z",
- "asOfBlock": 142945053,
+ "generatedAt": "2026-12-21T20:26:12.150Z",
+ "observedAt": "2026-12-21T20:26:12.150Z",
+ "asOfBlock": 143590576,
  "publicGate": {
   "enabled": true,
   "checkedAt": "2026-11-20T18:42:58.094Z",
@@ -21,8 +21,8 @@
   {
    "id": "current-v2-chain",
    "state": "stale",
-   "fromBlock": 142449082,
-   "throughBlock": 142945053,
+   "fromBlock": 142940053,
+   "throughBlock": 143590576,
    "authoritativeTimestamps": true,
    "scope": "verified last-known-good snapshot; live function advances with 128-block overlap"
   },
